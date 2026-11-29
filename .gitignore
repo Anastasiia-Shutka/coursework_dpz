@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Тести та інструменти
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Локальна база даних (створюється автоматично при запуску)
+*.db
+*.sqlite3
+*.db-journal
+
+# Секрети та локальні налаштування
+.env
+.env.*
+!.env.example
+
+# IDE / ОС
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Логи та тимчасові файли
+*.log
+*.tmp
